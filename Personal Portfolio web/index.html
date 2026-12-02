@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Shahzil Khan's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @keyframes emerge {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .intro_heading {
+            animation: emerge 2s ease-in-out;
+        }
+        .mini_headings {
+            animation: emerge 2s ease-in-out;
+        }
+        .contact_me_heading {
+            animation: emerge 2s ease-in-out;
+        }
+        .contact_text {
+            animation: emerge 2s ease-in-out;
+        }
+        .link_text {
+            animation: emerge 2s ease-in-out;
+        }
+        .details_text {
+            animation: emerge 2s ease-in-out;
+        }
+        .mini_container {
+            animation: emerge 2s ease-in-out;
+        }
+        .container {
+            animation: emerge 2s ease-in-out;
+        }
+    </style>
+</head>
+<body>
+    <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+    <div class="container">
+        <img src="images/My Pic.jpeg" alt="Profile Picture" width="150" class="profile_pic">
+        <h1 class="intro_heading">Muhammad Shahzil Khan,<br>Aspiring Software Engineer</h1>
+        <h2 class="mini_headings">About Me:</h2>
+        <div class="mini_container">
+            <p class="details_text">I am a rookie software engineer with a keen interest in developing various kinds of applications, especially in the field of web development. I attend Sir Syed University of Engineering and Technology where I studied various programming languages and frameworks, and I am always eager to learn and put my knowledge into practice.</p>
+        </div>
+        <h2 class="mini_headings">My Services:</h2>
+        <div class="mini_container">
+            <p class="details_text"><strong>Web Developement</strong> using HTML, CSS, JavaScript</p>
+            <p class="details_text"><strong>Backend Developement</strong> using Python, Java, SQL</p>
+            <p class="details_text"><strong>QA Testing</strong>: Using Selenium, JUnit</p>
+        </div>
+        <h2 class="mini_headings">My Projects:</h2>
+        <div class="mini_container">
+            <p class="details_text"><strong> (1)</strong> I worked on this simple Student College Searching Project alongside 3 students as part of a University project. This is a simple Python application that allows users to search for colleges based on their preferences.<a class="link_text" href="https://github.com/Shahzil-M4IN/Student-College-Project">Github Link</a></p>
+            <p class="details_text"><strong> (2)</strong> I worked on 5 different projects during my internship at Codsoft. These included a Contact Book, To-do List, Calculator, Password Generator, and a simple Rock-paper-scissors game. All made with Python and tkinter.<a class="link_text" href="https://github.com/Shahzil-M4IN/Codsoft-Internship">Github Link</a></p>
+            <p class="details_text"><strong> ...And this website!</strong></p>
+        </div>
+        <h2 class="mini_headings">Contact Me:</h2>
+        <div class="mini_container">
+            <p class="contact_text"><img src="icons/telephone.svg" alt="Phone number" width="15"> +92 3321270674</p>
+            <p class="contact_text"><img src="icons/envelope.svg" alt="Email" width="15"> shahzil2006@gmail.com</p>
+            <p><img src="icons/linkdin.png" alt="LinkedIn" width="15"> <a class="contact_link_text" href="https://www.linkedin.com/in/muhammad-shahzil-khan-bb7175294/">LinkedIn</a></p>
+            <p><img src="icons/github.png" alt="GitHub" width="15"> <a class="contact_link_text" href="https://github.com/Shahzil-M4IN">GitHub</a></p>
+        </div>
+    </div>
+    <img src="images/Light-mode-bg.png" alt="Background Image" class="background_pic bg-light">
+    <img src="images/Dark-mode-bg.png" alt="Background Image" class="background_pic bg-dark">
+    <script>
+        function toggleTheme() {
+            const root = document.documentElement;
+            const toggle = document.getElementById('theme_toggle');
+            const isDark = root.getAttribute('data-theme') === 'dark';
+            const next = isDark ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            localStorage.setItem('theme', next);
+            toggle.textContent === "Toggle Theme";
+        }
+    </script>
+</body>
