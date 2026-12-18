@@ -1,0 +1,226 @@
+[
+    {
+        "id":1,
+        "title":"PlayStation 5",
+        "category":"Gaming Console",
+        "price":230000,
+        "description":"The PlayStation 5 (PS5) is a home video game console developed by Sony Interactive Entertainment. Announced as the successor to the PlayStation 4 in 2019, it was released on November 12, 2020, in Australia, Japan, New Zealand, North America, Singapore, and South Korea, and on November 19, 2020, for the rest of the world.",
+        "manufacturer":"Sony Interactive Entertainment",
+        "image":"/images/PS5.jpeg",
+        "specifications": {
+            "RAM": "16GB",
+            "ROM": "1TB",
+            "Battery": "3000mAh",
+            "Display": "4K UHD"
+        }
+    },
+    {
+        "id":2,
+        "title":"XBOX Series X",
+        "category":"Gaming Console",
+        "price":240000,
+        "description":"The XBOX Series X is a home video game console developed by Microsoft. It was released on November 10, 2020, in Australia, Japan, New Zealand, North America, Singapore, and South Korea, and on November 19, 2020, for the rest of the world.",
+        "manufacturer":"Microsoft",
+        "image":"/images/XBOX Series X.jpeg",
+        "specifications": {
+            "RAM": "16GB",
+            "ROM": "1TB",
+            "Battery": "3000mAh",
+            "Display": "4K UHD"
+        }
+    },
+    {
+        "id": 3,
+        "title": "iPhone 15 Pro",
+        "category": "Mobile Phone",
+        "price": 440000,
+        "description": "The iPhone 15 Pro is a flagship smartphone developed by Apple. It features a titanium design, the A17 Pro chip, a customizable Action button, and a USB-C port. It was announced on September 12, 2023.",
+        "manufacturer": "Apple",
+        "image": "/images/iPhone 15 Pro.jpeg",
+        "specifications": {
+            "RAM": "8GB",
+            "ROM": "256GB",
+            "Display": "6.1-inch Super Retina XDR OLED",
+            "Battery": "3274mAh"
+        }
+    },
+    {
+        "id": 4,
+        "title": "Samsung Galaxy S24 Ultra",
+        "category": "Mobile Phone",
+        "price": 420000,
+        "description": "The Samsung Galaxy S24 Ultra is a flagship Android smartphone developed by Samsung Electronics. It includes a built-in S Pen, a 200MP main camera, and Galaxy AI features. It was released in January 2024.",
+        "manufacturer": "Samsung",
+        "image": "/images/Samsung galaxy s24.jpeg",
+        "specifications": {
+            "RAM": "12GB",
+            "ROM": "256GB",
+            "Display": "6.8-inch Dynamic AMOLED 2X",
+            "Battery": "5000mAh"
+        }
+    },
+    {
+        "id": 5,
+        "title": "MacBook Air M2",
+        "category": "Laptop",
+        "price": 330000,
+        "description": "The MacBook Air with M2 chip is a thin and light laptop developed by Apple. It features a 13.6-inch Liquid Retina display, fanless design, and all-day battery life. It was released in July 2022.",
+        "manufacturer": "Apple",
+        "image": "/images/MacBook air m2.jpeg",
+        "specifications": {
+            "RAM": "8GB",
+            "ROM": "256GB",
+            "Processor": "Apple M2",
+            "Display": "13.6-inch Liquid Retina"
+        }
+    },
+    {
+        "id": 6,
+        "title": "Dell XPS 15",
+        "category": "Laptop",
+        "price": 450000,
+        "description": "The Dell XPS 15 is a premium Windows laptop developed by Dell. It is designed for creators and professionals, with a high-resolution display, powerful processor, and a sleek aluminum chassis.",
+        "manufacturer": "Dell",
+        "image": "/images/Dell xps 15.jpeg",
+        "specifications": {
+            "RAM": "16GB",
+            "ROM": "512GB",
+            "Processor": "Intel Core i7",
+            "Display": "15.6-inch FHD+"
+        }
+    },
+    {
+        "id": 7,
+        "title": "iPad Pro 11-inch",
+        "category": "Tablet",
+        "price": 280000,
+        "description": "The iPad Pro 11-inch is a high-performance tablet developed by Apple. It supports the Apple Pencil and Magic Keyboard, making it suitable for both creative work and productivity.",
+        "manufacturer": "Apple",
+        "image": "/images/ipad pro 11 inch.jpeg",
+        "specifications": {
+            "RAM": "8GB",
+            "ROM": "256GB",
+            "Display": "11-inch Liquid Retina",
+            "Processor": "Apple M2"
+        }
+    },
+    {
+        "id": 8,
+        "title": "Samsung Galaxy Tab S9",
+        "category": "Tablet",
+        "price": 230000,
+        "description": "The Samsung Galaxy Tab S9 is a premium Android tablet developed by Samsung Electronics. It features a Dynamic AMOLED 2X display, IP68 water resistance, and an included S Pen.",
+        "manufacturer": "Samsung",
+        "image": "/images/galaxy tab S9.jpeg",
+        "specifications": {
+            "RAM": "8GB",
+            "ROM": "128GB",
+            "Display": "11-inch Dynamic AMOLED 2X",
+            "Battery": "8400mAh"
+        }
+    },
+    {
+        "id": 9,
+        "title": "Apple Watch Series 9",
+        "category": "Smartwatch",
+        "price": 135000,
+        "description": "The Apple Watch Series 9 is a smartwatch developed by Apple. It features the S9 chip, a brighter display, double tap gesture control, and advanced health and fitness tracking.",
+        "manufacturer": "Apple",
+        "image": "/images/apple watch series 9.jpeg",
+        "specifications": {
+            "Display": "45mm Always-On Retina LTPO OLED",
+            "ROM": "64GB",
+            "Battery": "18 hours",
+            "WaterResistance": "50 meters"
+        }
+    },
+    {
+        "id": 10,
+        "title": "Sony WH-1000XM5",
+        "category": "Headphones",
+        "price": 105000,
+        "description": "The Sony WH-1000XM5 is a wireless over-ear headphone developed by Sony. It is known for industry-leading noise cancellation, excellent sound quality, and long battery life.",
+        "manufacturer": "Sony",
+        "image": "/images/WH=1000xm5.jpeg",
+        "specifications": {
+            "Type": "Over-ear, Wireless",
+            "Battery": "30 hours",
+            "NoiseCancellation": "Active",
+            "Connectivity": "Bluetooth 5.2"
+        }
+    },
+    {
+        "id": 11,
+        "title": "Nintendo Switch OLED",
+        "category": "Gaming Console",
+        "price": 125000,
+        "description": "The Nintendo Switch OLED Model is a hybrid gaming console developed by Nintendo. It can be used as a handheld or docked to a TV, and features a vibrant 7-inch OLED screen. It was released on October 8, 2021.",
+        "manufacturer": "Nintendo",
+        "image": "/images/Switch OLED.jpeg",
+        "specifications": {
+            "RAM": "4GB",
+            "ROM": "64GB",
+            "Display": "7-inch OLED",
+            "Battery": "4.5 - 9 hours"
+        }
+    },
+    {
+        "id": 12,
+        "title": "Canon EOS R6 Mark II",
+        "category": "Camera",
+        "price": 750000,
+        "description": "The Canon EOS R6 Mark II is a full-frame mirrorless camera developed by Canon. It offers fast autofocus, 40fps continuous shooting, in-body image stabilization, and 4K 60p video recording.",
+        "manufacturer": "Canon",
+        "image": "/images/canon eos r6.jpeg",
+        "specifications": {
+            "Sensor": "24.2MP Full-Frame CMOS",
+            "Video": "4K 60p",
+            "ISO": "100-102400",
+            "Stabilization": "In-body 8-stop"
+        }
+    },
+    {
+        "id": 13,
+        "title": "Realme Note 70;",
+        "category": "Mobile Phone",
+        "price": 50000,
+        "description": "The Realme Note 70 is a smartphone developed by Realme. It features a large display, powerful performance, and a versatile camera system.",
+        "manufacturer": "Realme",
+        "image": "/images/realme note 70.jpeg",
+        "specifications": {
+            "RAM": "8GB",
+            "ROM": "128GB",
+            "Display": "6.7-inch AMOLED",
+            "Battery": "5000mAh"
+        }
+    },
+    {
+        "id": 14,
+        "title": "HP Envy x360",
+        "category": "Laptop",
+        "price": 330000,
+        "description": "The HP Envy x360 is a 2-in-1 laptop developed by HP. It features a vibrant display, powerful performance, and a versatile camera system.",
+        "manufacturer": "HP",
+        "image": "/images/hp envy x360.jpeg",
+        "specifications": {
+            "RAM": "16GB",
+            "ROM": "512GB",
+            "Display": "13.3-inch FHD+",
+            "Battery": "10 hours"
+        }
+    },
+    {
+        "id": 15,
+        "title": "TOZO A1",
+        "category": "Headphones",
+        "price": 9000,
+        "description": "The TOZO A1 is a pair of wireless headphones developed by TOZO. They feature active noise cancellation, long battery life, and high-quality sound.",
+        "manufacturer": "TOZO",
+        "image": "/images/tozo a1.jpeg",
+        "specifications": {
+            "Driver": "40mm",
+            "Impedance": "32Ω",
+            "Battery": "2000mAh"
+        }   
+    }
+]
