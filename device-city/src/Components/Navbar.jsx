@@ -19,7 +19,7 @@ function Navbar() {
         }}>
             <h1><Link to="/" style={{ color: 'white' }}>Device City</Link></h1>
             <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                <Link to="/store" style={{ color: 'white', backgroundColor: '#a8cf1b', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>Store</Link>
+                <Link to="/store" style={{ color: 'white', backgroundColor: '#bc34e1', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>Store</Link>
                 <Link to="/cart" style={{ color: 'white', backgroundColor: '#bc34e1', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>
                         Cart({totalItems}) 
                 </Link>
@@ -39,10 +39,10 @@ function Navbar() {
                     </div>
                 ) : (
                     <div style={{ display: 'flex', gap: '1.2rem' }}>
-                        <Link to="/login" style={{ color: 'white', backgroundColor: '#3498db', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>
+                        <Link to="/login" style={{ color: 'white', backgroundColor: '#bc34e1', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>
                             Login
                         </Link>
-                        <Link to="/signup" style={{ color: 'white' ,backgroundColor: '#2ecc71', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>
+                        <Link to="/signup" style={{ color: 'white' ,backgroundColor: '#bc34e1', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>
                             Sign Up
                         </Link>
                     </div>
