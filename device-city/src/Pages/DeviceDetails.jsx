@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useCart } from '../Contexts/CartContext';
 import DeviceData from '../Data/Devices.json';
+import { assetUrl } from '../utils/assetUrl';
 
 function DeviceDetails() {
   const { id } = useParams();
@@ -24,7 +25,7 @@ function DeviceDetails() {
         ← Back
       </button>
       <div style={{display: 'flex', gap: '2rem', flexWrap: 'wrap' }}>
-        <img src={device.image} alt={device.title} style={{ width: '300px', borderRadius: '8px' }} />
+        <img src={assetUrl(device.image)} alt={device.title} style={{ width: '300px', borderRadius: '8px' }} />
         <div>
           <h1>{device.title}</h1>
           <p><strong>Category:</strong> {device.category}</p>
