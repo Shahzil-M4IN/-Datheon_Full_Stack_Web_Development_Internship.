@@ -19,7 +19,6 @@ function Navbar() {
         }}>
             <h1><Link to="/" style={{ color: 'white' }}>Device City</Link></h1>
             <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                <Link to="/store" style={{ color: 'white', backgroundColor: '#bc34e1', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>Store</Link>
                 <Link to="/cart" style={{ color: 'white', backgroundColor: '#bc34e1', padding: '0.3rem 0.8rem', borderRadius: '4px' }}>
                         Cart({totalItems}) 
                 </Link>
