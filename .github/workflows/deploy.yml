@@ -38,7 +38,7 @@ jobs:
       - name: Assemble site
         run: |
           mkdir -p _site
-          cp -r "Personal Portfolio web" _site/ 2>/dev/null || true
+          cp -r "Personal Portfolio Website" _site/ 2>/dev/null || true
           cp index.html _site/
           cp -r device-city/dist _site/device-city
 
