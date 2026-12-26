@@ -16,8 +16,8 @@ function Home() {
                 </button>
             </Link>
 
-            <section style={{ maxWidth: '760px', margin: '3rem auto 0', textAlign: 'left' }}>
-                <h2 style={{ color: '#2c3e50', marginBottom: '1rem' }}>What’s New</h2>
+            <section style={{ maxWidth: '760px', margin: '3rem auto 0', textAlign: 'center' }}>
+                <h2 style={{ color: '#2c3e50', marginBottom: '1rem' }}>What's? New</h2>
                 <article style={{
                     display: 'flex',
                     flexWrap: 'wrap',
@@ -25,7 +25,8 @@ function Home() {
                     background: 'white',
                     padding: '1.5rem',
                     borderRadius: '8px',
-                    border: '1px solid #ddd'
+                    border: '1px solid #ddd',
+                    opacity: '0.9'
                 }}>
                     <img
                         src={assetUrl(newDevice.image)}
