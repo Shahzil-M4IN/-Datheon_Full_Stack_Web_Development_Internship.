@@ -31,7 +31,7 @@ export function CartProvider({ children }) {
   const addToCart = (device) => {
     if (!user) {
       alert('Please login to add items to cart');
-      return;
+      return false;
     }
     setCart((prevCart) => {
       const existingItem = prevCart.find((item) => item.id === device.id);
@@ -48,6 +48,7 @@ export function CartProvider({ children }) {
       localStorage.setItem(`cart_${user.id}`, JSON.stringify(newCart));
       return newCart;
     });
+    return true;
   };
 
   const removeFromCart = (deviceId) => {
