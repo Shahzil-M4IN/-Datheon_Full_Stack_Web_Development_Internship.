@@ -46,8 +46,9 @@ function DeviceDetails() {
           </div>
           <button 
             onClick={() => {
-              addToCart(device);
-              alert('Added to cart!');
+              if (addToCart(device)) {
+                alert('Added to cart!');
+              }
             }}
             style={{
               padding: '0.75rem 1.5rem',
