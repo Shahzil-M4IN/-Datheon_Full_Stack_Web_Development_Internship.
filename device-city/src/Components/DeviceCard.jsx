@@ -21,8 +21,9 @@ function DeviceCard({ device }) {
         <button style={{ marginRight: '0.5rem' }}>View Details</button>
       </Link>
       <button onClick={() => {
-        addToCart(device);
-        alert('Added to cart!');
+        if (addToCart(device)){
+          alert('Added to cart!');
+        }
       }}>Add to Cart</button>
     </div>
   );
